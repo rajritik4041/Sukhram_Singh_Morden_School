@@ -142,6 +142,14 @@ export default function ContactPage() {
                       For urgent inquiries, please visit the campus administrative office in person during operational hours.
                     </div>
                   </div>
+
+                  {/* Independent Sample Disclaimer */}
+                  <div className="p-4 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 text-xs flex items-start gap-3">
+                    <AlertCircle className="w-5 h-5 text-amber-700 shrink-0 mt-0.5" />
+                    <p className="leading-relaxed">
+                      <strong>Note:</strong> This website is an independent sample design created for demonstration purposes only. It is not the official website of Sukhram Singh Modern Public School and has not been approved or endorsed by the school.
+                    </p>
+                  </div>
                 </div>
               </div>
 

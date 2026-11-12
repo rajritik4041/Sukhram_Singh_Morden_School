@@ -14,6 +14,7 @@ import {
   Sparkles,
   Phone,
   Mail,
+  AlertCircle,
 } from "lucide-react";
 import SchoolLogo from "./SchoolLogo";
 import { useSchoolData } from "@/lib/store";
@@ -234,10 +235,25 @@ export default function Footer() {
           </p>
         </div>
 
+        {/* Independent Sample & Demonstration Disclaimer Card */}
+        <div className="mt-4 p-4 rounded-xl bg-[#0b1c2d] border border-[#C6A15B]/30 text-xs text-slate-300">
+          <div className="flex items-start gap-3">
+            <AlertCircle className="w-5 h-5 text-[#C6A15B] shrink-0 mt-0.5" />
+            <div className="space-y-1">
+              <p className="font-bold text-[#C6A15B] uppercase tracking-wider text-[11px]">
+                Independent Sample Design Disclaimer
+              </p>
+              <p className="text-xs text-slate-200 leading-relaxed">
+                <strong>Note:</strong> This website is an independent sample design created for demonstration purposes only. It is not the official website of Sukhram Singh Modern Public School and has not been approved or endorsed by the school.
+              </p>
+            </div>
+          </div>
+        </div>
+
         {/* Bottom Bar */}
         <div className="mt-8 pt-6 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-400">
           <div>
-            © {new Date().getFullYear()} Sukhram Singh Modern Public School, Madhupur. All rights reserved.
+            © {new Date().getFullYear()} Sukhram Singh Modern Public School (Independent Demonstration Design). All rights reserved.
           </div>
           <div className="flex flex-wrap items-center gap-6 text-[11px]">
             <Link href="/about" className="hover:text-white transition-colors">

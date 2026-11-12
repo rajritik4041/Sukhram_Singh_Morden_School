@@ -511,6 +511,10 @@ export default function AdminPortalPage() {
               </button>
             </form>
 
+            <div className="p-3 bg-amber-50 rounded-xl border border-amber-200 text-[11px] text-amber-900 leading-snug">
+              <strong>Note:</strong> This website is an independent sample design created for demonstration purposes only. It is not the official website of Sukhram Singh Modern Public School and has not been approved or endorsed by the school.
+            </div>
+
             <div className="pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
               <Link href="/" className="hover:text-[#102A43] transition-colors">
                 ← Return to Public Website

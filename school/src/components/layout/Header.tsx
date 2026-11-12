@@ -23,6 +23,7 @@ import {
   Users,
   Compass,
   ArrowRight,
+  AlertCircle,
 } from "lucide-react";
 import SchoolLogo from "./SchoolLogo";
 import AdmissionModal from "../common/AdmissionModal";
@@ -243,6 +244,19 @@ export default function Header() {
   return (
     <>
       <header className="sticky top-0 z-40 w-full bg-white shadow-sm transition-all duration-200">
+        {/* INDEPENDENT SAMPLE / DEMONSTRATION DISCLAIMER STRIP */}
+        <aside aria-label="Demonstration Notice" className="bg-[#0b1c2d] text-slate-200 text-[10px] sm:text-[11px] py-1.5 px-3 sm:px-6 border-b border-[#C6A15B]/30">
+          <div className="max-w-7xl mx-auto flex items-center justify-center gap-2 text-center leading-snug">
+            <span className="inline-flex items-center gap-1 font-bold text-[#C6A15B] uppercase tracking-wider text-[9px] sm:text-[10px] bg-[#C6A15B]/15 px-1.5 py-0.5 rounded border border-[#C6A15B]/30 shrink-0">
+              <AlertCircle className="w-3 h-3 text-[#C6A15B]" />
+              <span>Sample Design</span>
+            </span>
+            <span className="text-slate-300">
+              <strong className="text-white">Note:</strong> This website is an independent sample design created for demonstration purposes only. It is not the official website of Sukhram Singh Modern Public School and has not been approved or endorsed by the school.
+            </span>
+          </div>
+        </aside>
+
         {/* TOP INSTITUTIONAL BAR */}
         <div className="bg-[#102A43] text-white text-[11px] sm:text-xs py-1.5 px-4 sm:px-8 border-b border-[#C6A15B]/30">
           <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">

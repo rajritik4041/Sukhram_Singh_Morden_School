@@ -79,6 +79,14 @@ export default function AboutPage() {
                     </p>
                   </div>
                 </div>
+
+                {/* Independent Sample Design Disclaimer */}
+                <div className="p-4 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 text-xs flex items-start gap-3">
+                  <ShieldCheck className="w-5 h-5 text-amber-700 shrink-0 mt-0.5" />
+                  <p className="leading-relaxed">
+                    <strong>Note:</strong> This website is an independent sample design created for demonstration purposes only. It is not the official website of Sukhram Singh Modern Public School and has not been approved or endorsed by the school.
+                  </p>
+                </div>
               </div>
 
               <div className="lg:col-span-5 relative">
