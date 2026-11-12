@@ -30,15 +30,15 @@ export default function Footer() {
           <div className="flex items-center gap-2">
             <ShieldCheck className="w-4 h-4 text-[#102A43]" />
             <span>
-              Official Government UDISE Registered School Code: <strong className="font-bold tracking-wider">{settings.udiseCode || "09700319517"}</strong>
+              Sample Design Concept: <strong className="font-bold tracking-wider">Independent Demonstration Showcase</strong>
             </span>
           </div>
           <div className="flex items-center gap-4 text-[11px]">
-            <span>Recognized Educational Institution</span>
-            <span>•</span>
             <span>Classes 1 to 8 (Co-educational)</span>
             <span>•</span>
-            <span>Established {stats.established || 2014}</span>
+            <span>Madhupur, Robertsganj, Sonbhadra</span>
+            <span>•</span>
+            <span>Est. {stats.established || 2014}</span>
           </div>
         </div>
       </div>
@@ -228,10 +228,10 @@ export default function Footer() {
         {/* Directory Notice & Provisional Status Card */}
         <div className="mt-12 p-4 rounded-xl bg-white/5 border border-white/10 text-xs text-slate-300">
           <p className="font-semibold text-[#C6A15B] mb-1">
-            Official Public Records Notice:
+            Directory Reference Note:
           </p>
           <p className="text-[11px] leading-relaxed text-slate-300">
-            {settings.schoolName || "Sukhram Singh Modern Public School"} is an established educational institution in Madhupur, Robertsganj block, Sonbhadra district, Uttar Pradesh (UDISE Code: {settings.udiseCode || "09700319517"}, Est. {stats.established || 2014}, Classes 1–8). Statistical records shown on this site ({stats.students} enrolled students, {stats.teachers} teaching staff, {stats.classrooms} classrooms) are derived from official educational directories and can be updated through the administration portal.
+            {settings.schoolName || "Sukhram Singh Modern Public School"} is an educational institution located in Madhupur, Robertsganj block, Sonbhadra district, Uttar Pradesh (Est. {stats.established || 2014}, Classes 1–8). Statistical records shown on this demonstration site ({stats.students} enrolled students, {stats.teachers} teaching staff, {stats.classrooms} classrooms) are reference metrics for display purposes and can be configured through the administration portal.
           </p>
         </div>
 

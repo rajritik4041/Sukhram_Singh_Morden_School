@@ -98,7 +98,7 @@ export default function AdmissionModal({
               <span className="inline-block px-2 py-0.5 text-[10px] uppercase font-bold tracking-widest bg-[#C6A15B] text-[#102A43] rounded">
                 Session 2025–26
               </span>
-              <span className="text-xs text-slate-300">UDISE: 09700319517</span>
+              <span className="text-xs text-slate-300">Classes 1–8 (Co-ed)</span>
             </div>
             <h3 className="text-lg font-serif-title font-bold text-white mt-1">
               Admission Enquiry Form

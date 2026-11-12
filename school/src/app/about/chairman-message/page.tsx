@@ -53,7 +53,7 @@ export default function ChairmanMessagePage() {
                 <div className="p-4 rounded-xl bg-[#F7F8FA] border border-slate-200 text-xs text-slate-500 space-y-1">
                   <p className="font-semibold text-slate-700">Governance Desk Notice:</p>
                   <p>
-                    Official named biography and personal portrait are subject to management confirmation before publication.
+                    Biographical details and portrait represent sample leadership representation.
                   </p>
                 </div>
               </div>
@@ -71,7 +71,7 @@ export default function ChairmanMessagePage() {
 
                 <div className="text-sm sm:text-base text-slate-700 leading-relaxed space-y-4 font-light">
                   <p>
-                    Welcome to the official portal of Sukhram Singh Modern Public School. Founded in 2014, our institution was born out of an earnest aspiration: to provide children in Madhupur, Bat Bantara, and the wider Robertsganj region with a structured, disciplined, and genuinely uplifting elementary education.
+                    Welcome to Sukhram Singh Modern Public School. Founded in 2014, our institution was born out of an earnest aspiration: to provide children in Madhupur, Bat Bantara, and the wider Robertsganj region with a structured, disciplined, and genuinely uplifting elementary education.
                   </p>
 
                   <p>
@@ -103,7 +103,7 @@ export default function ChairmanMessagePage() {
 
                   <div className="text-right">
                     <span className="inline-block px-3 py-1 rounded bg-[#102A43]/5 text-[#102A43] font-serif text-sm italic font-semibold">
-                      [Official Seal]
+                      [Institutional Seal]
                     </span>
                   </div>
                 </div>

@@ -305,7 +305,7 @@ export default function AdminPortalPage() {
         ...noticeForm,
         date: new Date().toISOString().split("T")[0],
       });
-      showFeedback("New notice published to official bulletin.");
+      showFeedback("New notice published successfully.");
     }
     setIsNoticeModalOpen(false);
   };
@@ -454,7 +454,7 @@ export default function AdminPortalPage() {
               Sukhram Singh Modern Public School, Madhupur
             </p>
             <div className="mt-2 inline-block px-2.5 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-white/10 text-[#C6A15B]">
-              UDISE: 09700319517
+              Sample Portal • Classes 1–8
             </div>
           </div>
 
@@ -552,7 +552,7 @@ export default function AdminPortalPage() {
               <h2 className="text-sm font-serif-title font-bold text-white mt-0.5">
                 Sukhram Singh MPS
               </h2>
-              <p className="text-[10px] text-slate-400">UDISE: 09700319517</p>
+              <p className="text-[10px] text-slate-400">Classes 1–8 • Estd. 2014</p>
             </div>
             <button
               onClick={() => setSidebarOpen(false)}
@@ -1208,10 +1208,10 @@ export default function AdminPortalPage() {
               <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                 <div>
                   <h3 className="text-base font-serif-title font-bold text-[#102A43]">
-                    Official Notices & Circulars ({notices.length})
+                    Notices & Circulars ({notices.length})
                   </h3>
                   <p className="text-xs text-slate-500">
-                    Publish or update official exam timetables, holiday announcements, and admission circulars.
+                    Publish or update exam timetables, holiday announcements, and admission circulars.
                   </p>
                 </div>
                 <button
@@ -1598,10 +1598,10 @@ export default function AdminPortalPage() {
             <div className="space-y-6">
               <div>
                 <h3 className="text-base font-serif-title font-bold text-[#102A43]">
-                  School Leadership Profiles & Official Messages
+                  School Leadership Profiles & Messages
                 </h3>
                 <p className="text-xs text-slate-500">
-                  Update Chairman and Principal names, designations, approved messages, and official portrait photographs.
+                  Update Chairman and Principal names, designations, approved messages, and portrait photographs.
                 </p>
               </div>
 
@@ -1624,7 +1624,7 @@ export default function AdminPortalPage() {
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <div>
                         <label className="block text-xs font-semibold text-slate-700 mb-1">
-                          Official Name / Desk Title <span className="text-red-500">*</span>
+                          Name / Title <span className="text-red-500">*</span>
                         </label>
                         <input
                           type="text"
@@ -1681,7 +1681,7 @@ export default function AdminPortalPage() {
 
                     <div>
                       <label className="block text-xs font-semibold text-slate-700 mb-1">
-                        Full Official Leadership Address
+                        Full Leadership Address / Message
                       </label>
                       <textarea
                         rows={5}
@@ -2152,7 +2152,7 @@ export default function AdminPortalPage() {
                       className="rounded text-[#C6A15B]"
                     />
                     <span>
-                      Mark figures as officially verified (removes &quot;Pending Verification&quot; badge)
+                      Mark figures as reviewed (removes &quot;Pending Verification&quot; badge)
                     </span>
                   </label>
                 </div>
@@ -2180,7 +2180,7 @@ export default function AdminPortalPage() {
                   School Information & Marquee Banner
                 </h3>
                 <p className="text-xs text-slate-500">
-                  Update official contact placeholders, office working hours, and top marquee notice.
+                  Update contact placeholders, office working hours, and top marquee notice.
                 </p>
               </div>
 
@@ -2190,7 +2190,7 @@ export default function AdminPortalPage() {
               >
                 <div>
                   <label className="block text-xs font-semibold text-slate-700 mb-1">
-                    Official School Name
+                    School Name (Sample Context)
                   </label>
                   <input
                     type="text"
@@ -2208,11 +2208,11 @@ export default function AdminPortalPage() {
 
                 <div>
                   <label className="block text-xs font-semibold text-slate-700 mb-1">
-                    Official UDISE Code
+                    UDISE Code (Temporarily Blanked / Optional)
                   </label>
                   <input
                     type="text"
-                    required
+                    placeholder="Leave blank or enter code when authorized"
                     value={editableSettings.udiseCode}
                     onChange={(e) =>
                       setEditableSettings({
@@ -2262,7 +2262,7 @@ export default function AdminPortalPage() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label className="block text-xs font-semibold text-slate-700 mb-1">
-                      Official Phone / Helpline
+                      Phone / Helpline Desk
                     </label>
                     <input
                       type="text"
@@ -2280,7 +2280,7 @@ export default function AdminPortalPage() {
 
                   <div>
                     <label className="block text-xs font-semibold text-slate-700 mb-1">
-                      Official Institutional Email
+                      Institutional Email Desk
                     </label>
                     <input
                       type="email"

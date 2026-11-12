@@ -268,7 +268,7 @@ export default function Header() {
               <span className="hidden md:inline-block text-[#C6A15B]">•</span>
               <span className="hidden md:flex items-center gap-1.5 text-slate-300">
                 <span className="bg-[#C6A15B]/20 text-[#C6A15B] px-1.5 py-0.5 rounded text-[10px] font-bold">
-                  UDISE: {settings.udiseCode}
+                  Classes 1 to 8 (Co-ed)
                 </span>
                 <span>Est. {settings.establishedYear || 2014}</span>
               </span>

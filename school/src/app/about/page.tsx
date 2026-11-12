@@ -51,19 +51,19 @@ export default function AboutPage() {
                 </p>
 
                 <p className="text-sm text-slate-600 leading-relaxed">
-                  As a Private Unaided (Recognized) institution registered under Government UDISE Code <strong>09700319517</strong>, our school maintains strict adherence to educational standards. We offer a balanced curriculum where academic excellence is paired with physical training, moral education, digital literacy, and cultural enrichment.
+                  Operating as a co-educational institution for elementary education, our school maintains a student-first philosophy. We offer a balanced curriculum where academic excellence is paired with physical training, moral education, digital literacy, and cultural enrichment.
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
                   <div className="p-4 rounded-xl bg-[#F7F8FA] border border-slate-200 space-y-1">
                     <div className="text-xs font-bold text-[#102A43] uppercase tracking-wider">
-                      Official UDISE Registration
+                      Academic Scope
                     </div>
                     <div className="text-base font-serif-title font-bold text-[#176B67]">
-                      09700319517
+                      Elementary Education
                     </div>
                     <p className="text-[11px] text-slate-500">
-                      Recognized elementary co-educational institution
+                      Primary & Upper Primary Divisions
                     </p>
                   </div>
 
@@ -116,10 +116,10 @@ export default function AboutPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-8">
             <div className="mb-6 text-center max-w-xl mx-auto">
               <h3 className="text-xl font-serif-title font-bold text-[#102A43]">
-                Official Directory Specifications
+                Directory Reference Specifications
               </h3>
               <p className="text-xs text-slate-500 mt-1">
-                Data recorded in public educational directories (subject to verification)
+                Data recorded in public educational directories (reference metrics)
               </p>
             </div>
 
@@ -167,7 +167,7 @@ export default function AboutPage() {
                 <div className="text-xs font-semibold text-slate-600 mt-1">
                   Established Year
                 </div>
-                <div className="text-[10px] text-emerald-600 mt-0.5">Official Record</div>
+                <div className="text-[10px] text-slate-500 mt-0.5">Reference Year</div>
               </div>
             </div>
           </div>

@@ -12,7 +12,7 @@ import {
 export const siteSettings: SiteSettings = {
   schoolName: "Sukhram Singh Modern Public School",
   hindiName: "सुखराम सिंह मॉडर्न पब्लिक स्कूल",
-  udiseCode: "09700319517",
+  udiseCode: "",
   establishedYear: 2014,
   address: "Madhupur, Bat Bantara, Robertsganj, Sonbhadra, Uttar Pradesh, India – 231216",
   village: "Madhupur / Bat Bantara",
@@ -21,11 +21,11 @@ export const siteSettings: SiteSettings = {
   state: "Uttar Pradesh",
   pincode: "231216",
   schoolType: "Co-educational (Classes 1 to 8)",
-  managementType: "Private Unaided (Recognized)",
-  officialPhonePlaceholder: "+91 [Contact Pending Official Verification]",
-  officialEmailPlaceholder: "info@[Pending Verification].edu.in",
+  managementType: "Elementary School (Classes 1 to 8)",
+  officialPhonePlaceholder: "Contact desk being updated",
+  officialEmailPlaceholder: "Email desk being updated",
   officeHours: "Monday to Saturday: 8:00 AM – 2:30 PM",
-  bannerNotice: "Admissions Open for Academic Session 2025–26 (Classes 1 to 8) • UDISE: 09700319517",
+  bannerNotice: "Sample Website Concept • Admissions Consultation Available for Classes 1 to 8 (Madhupur, Robertsganj)",
 };
 
 export const provisionalStats: SchoolStats = {
@@ -139,7 +139,7 @@ export const facilitiesData: Facility[] = [
     category: "Technology",
     tagline: "Building digital literacy for 21st-century learners",
     description:
-      "Recognized in official records for computer infrastructure, the school provides foundational digital literacy sessions. Students are introduced to computer basics, keyboard skills, educational software, and safe internet usage under faculty guidance.",
+      "Equipped with computer workstations, the school provides foundational digital literacy sessions. Students are introduced to computer basics, keyboard skills, educational software, and safe internet usage under faculty guidance.",
     features: [
       "Desktop computing systems for student practice",
       "Foundational computer science syllabus (Classes 1–8)",
@@ -254,7 +254,7 @@ export const initialNotices: Notice[] = [
     summary:
       "Parents seeking admission for their wards in Classes 1 to 8 for the upcoming academic session may submit an online enquiry or visit the administrative office.",
     content:
-      "Sukhram Singh Modern Public School, Madhupur, invites admission enquiries for Classes 1 to 8 for the academic year 2025–26. Parents are requested to collect or download the official enquiry form. Necessary documents include Birth Certificate, Transfer Certificate (if applicable), Student Aadhar Card, and recent passport-size photographs. For assistance, contact the school office during working hours.",
+      "Sukhram Singh Modern Public School, Madhupur, invites admission enquiries for Classes 1 to 8 for the academic year 2025–26. Parents are requested to collect or download the enquiry form. Necessary documents include Birth Certificate, Transfer Certificate (if applicable), Student Aadhar Card, and recent passport-size photographs. For assistance, contact the school office during working hours.",
     pdfUrl: "#",
     isImportant: true,
     published: true,
@@ -525,8 +525,8 @@ export const admissionFaqs = [
     a: "Sukhram Singh Modern Public School offers admission for Classes 1 through 8 (Co-educational). Active divisions comprise Primary (Classes 1–5) and Upper Primary (Classes 6–8).",
   },
   {
-    q: "What is the official UDISE Code of the institution?",
-    a: "The institution's registered government UDISE Code is 09700319517.",
+    q: "Where is the campus located in Sonbhadra?",
+    a: "The school campus is located at Madhupur (Bat Bantara), within the Robertsganj block of Sonbhadra district, Uttar Pradesh – 231216.",
   },
   {
     q: "What documents are required at the time of admission?",

@@ -111,7 +111,7 @@ export default function HomePage() {
               {/* Institution Seal & Affiliation Strip */}
               <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-[#C6A15B]/40 text-xs text-slate-200">
                 <span className="w-2 h-2 rounded-full bg-[#C6A15B] animate-pulse" />
-                <span className="font-semibold text-white">UDISE: 09700319517</span>
+                <span className="font-semibold text-white">Classes 1 to 8 (Co-ed)</span>
                 <span className="text-[#C6A15B]">•</span>
                 <span>Established 2014</span>
                 <span className="text-[#C6A15B]">•</span>
@@ -241,9 +241,9 @@ export default function HomePage() {
                   <div className="flex items-start gap-3 p-3.5 rounded-xl bg-[#F7F8FA] border border-slate-200">
                     <CheckCircle2 className="w-5 h-5 text-[#176B67] shrink-0 mt-0.5" />
                     <div>
-                      <h4 className="text-xs font-bold text-[#102A43]">Recognized Standards</h4>
+                      <h4 className="text-xs font-bold text-[#102A43]">Academic Quality</h4>
                       <p className="text-xs text-slate-500 mt-0.5">
-                        UDISE 09700319517 compliant with structured educational guidelines.
+                        Structured syllabus aligned with primary & upper primary benchmarks.
                       </p>
                     </div>
                   </div>
@@ -293,7 +293,7 @@ export default function HomePage() {
                 Institutional Statistics at a Glance
               </h2>
               <p className="text-xs text-slate-300">
-                Official directory-listed provisional figures • Managed via administrative portal
+                Directory reference metrics • Configurable via administrative portal
               </p>
             </div>
 
@@ -364,7 +364,7 @@ export default function HomePage() {
             <div className="mt-8 p-3 rounded-xl bg-white/5 border border-[#C6A15B]/30 max-w-3xl mx-auto flex items-center justify-center gap-2 text-center text-xs text-slate-300">
               <span className="text-amber-400 font-bold">* Notice:</span>
               <span>
-                These metrics represent directory-listed figures from official public registries and are marked pending annual verification by school management prior to administrative publication.
+                These metrics represent directory reference values and can be configured through the administrative dashboard.
               </span>
             </div>
           </div>
@@ -745,7 +745,7 @@ export default function HomePage() {
                 Leadership & Academic Governance
               </h2>
               <p className="text-xs text-slate-500">
-                Official leadership desks • Content subject to formal authorization by school administration
+                Institutional leadership perspectives • Demonstrating school vision and philosophy
               </p>
             </div>
 
@@ -783,7 +783,7 @@ export default function HomePage() {
 
                 <div className="pt-4 border-t border-slate-100 flex items-center justify-between">
                   <span className="text-[11px] text-slate-400 font-mono">
-                    Official Governance Desk
+                    Governance Desk
                   </span>
                   <Link
                     href="/about/chairman-message"
@@ -931,13 +931,13 @@ export default function HomePage() {
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
               <div className="max-w-2xl space-y-2">
                 <span className="text-xs font-bold uppercase tracking-widest text-[#176B67]">
-                  Official Bulletin
+                  Campus Bulletin
                 </span>
                 <h2 className="text-3xl sm:text-4xl font-serif-title font-bold text-[#102A43]">
                   Notice & Announcement Centre
                 </h2>
                 <p className="text-sm text-slate-600">
-                  Stay updated with official school circulars, assessment timetables, admission alerts, and holiday notifications.
+                  Stay updated with school circulars, assessment timetables, admission alerts, and holiday notifications.
                 </p>
               </div>
 
@@ -1193,7 +1193,7 @@ export default function HomePage() {
             </div>
 
             <div className="pt-6 flex flex-wrap items-center justify-center gap-6 text-xs text-slate-300">
-              <span>UDISE Code: <strong>09700319517</strong></span>
+              <span>Classes: <strong>1 to 8 (Co-educational)</strong></span>
               <span>•</span>
               <span>Established 2014</span>
               <span>•</span>

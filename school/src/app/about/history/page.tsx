@@ -69,7 +69,7 @@ export default function HistoryPage() {
             </p>
 
             <p className="text-sm text-slate-600 leading-relaxed">
-              Over the past decade, the school has grown steadily from its initial foundational batches into a comprehensive elementary institution instructing Classes 1 through 8. Registered with UDISE Code <strong>09700319517</strong>, the school remains anchored in its founding ethos — that every child possesses unique potential worthy of patient mentorship.
+              Over the past decade, the school has grown steadily from its initial foundational batches into a comprehensive elementary institution instructing Classes 1 through 8. The school remains anchored in its founding ethos — that every child possesses unique potential worthy of patient mentorship.
             </p>
           </div>
         </section>

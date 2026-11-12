@@ -45,7 +45,7 @@ export default function ManagementPage() {
               <ShieldCheck className="w-5 h-5 text-[#C6A15B] shrink-0 mt-0.5" />
               <div className="text-xs text-slate-600 space-y-1">
                 <p className="font-semibold text-slate-800">
-                  Regulatory Adherence: UDISE 09700319517
+                  Institutional Scope: Elementary Education (Classes 1–8)
                 </p>
                 <p>
                   The administration ensures full compliance with statutory educational guidelines of the Uttar Pradesh state government, focusing on classroom safety, teacher qualifications, clean sanitation, and fair admissions.
@@ -66,7 +66,7 @@ export default function ManagementPage() {
                 Leadership Portfolios
               </h3>
               <p className="text-xs text-slate-500">
-                Official information pending administrative profile publication
+                Leadership perspectives representing school development
               </p>
             </div>
 
@@ -88,7 +88,7 @@ export default function ManagementPage() {
                       </div>
                       <div>
                         <div className="inline-block px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-[#102A43]/5 text-[#102A43]">
-                          {member.isPendingVerification ? "Official Desk" : "Executive"}
+                          {member.isPendingVerification ? "Leadership Desk" : "Executive"}
                         </div>
                         <h4 className="text-lg font-serif-title font-bold text-[#102A43] mt-0.5">
                           {member.name}

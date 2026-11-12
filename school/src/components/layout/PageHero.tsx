@@ -52,7 +52,7 @@ export default function PageHero({
             </span>
             <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-white/10 text-slate-200 border border-white/15">
               <ShieldCheck className="w-3 h-3 text-[#C6A15B]" />
-              <span>UDISE: 09700319517 • Est. 2014</span>
+              <span>Classes 1 to 8 • Est. 2014</span>
             </span>
           </div>
 

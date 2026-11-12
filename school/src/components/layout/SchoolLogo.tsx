@@ -93,7 +93,7 @@ export default function SchoolLogo({
               isLight ? "text-slate-600" : "text-slate-300"
             }`}
           >
-            Madhupur, Sonbhadra • UDISE: 09700319517
+            Madhupur, Sonbhadra • Sample Design Concept
           </span>
         </div>
       )}

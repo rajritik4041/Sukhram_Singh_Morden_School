@@ -53,7 +53,7 @@ export default function PrincipalMessagePage() {
                 <div className="p-4 rounded-xl bg-[#F7F8FA] border border-slate-200 text-xs text-slate-500 space-y-1">
                   <p className="font-semibold text-slate-700">Academic Desk Notice:</p>
                   <p>
-                    Official named biography and personal portrait are subject to management confirmation before publication.
+                    Academic leadership profile represents sample institutional presentation.
                   </p>
                 </div>
               </div>

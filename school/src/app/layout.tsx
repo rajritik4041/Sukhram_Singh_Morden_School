@@ -4,45 +4,41 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://sukhramsinghmodernschool.edu.in"),
   title: {
-    default: "Sukhram Singh Modern Public School | Madhupur, Sonbhadra",
-    template: "%s | Sukhram Singh Modern Public School",
+    default: "Sukhram Singh Modern Public School (Sample Design Concept) | Madhupur, Sonbhadra",
+    template: "%s | Sukhram Singh Modern Public School (Sample Design)",
   },
   description:
-    "Official institutional website of Sukhram Singh Modern Public School, Madhupur, Bat Bantara, Robertsganj, Sonbhadra, Uttar Pradesh (UDISE: 09700319517). Nurturing academic excellence, character, and discipline in Classes 1 to 8 since 2014.",
+    "Independent sample design concept created for demonstration purposes only. Not the official website of Sukhram Singh Modern Public School, Madhupur, Robertsganj, Sonbhadra.",
   keywords: [
-    "Sukhram Singh Modern Public School",
-    "Sukhram Singh School Madhupur",
-    "Schools in Robertsganj",
-    "Schools in Sonbhadra",
-    "UDISE 09700319517",
-    "Best school in Madhupur Sonbhadra",
-    "Elementary school Sonbhadra Uttar Pradesh",
-    "School admission Robertsganj 2025",
+    "Sukhram Singh Modern Public School Sample",
+    "Sukhram Singh School Madhupur Demo",
+    "School website design concept",
+    "Madhupur Robertsganj Sonbhadra",
+    "Elementary education demo website",
   ],
-  authors: [{ name: "Sukhram Singh Modern Public School" }],
-  creator: "Sukhram Singh Modern Public School",
-  publisher: "Sukhram Singh Modern Public School",
+  authors: [{ name: "Independent Design Concept" }],
+  creator: "Independent Design Concept",
+  publisher: "Independent Design Concept",
   formatDetection: {
     email: false,
     address: true,
     telephone: false,
   },
   openGraph: {
-    title: "Sukhram Singh Modern Public School | Excellence in Education",
+    title: "Sukhram Singh Modern Public School (Sample Design Concept)",
     description:
-      "Nurturing knowledge, character, and confidence for a brighter tomorrow in Madhupur, Robertsganj, Sonbhadra (UDISE: 09700319517).",
+      "Independent sample design created for demonstration purposes only. Not the official website of Sukhram Singh Modern Public School.",
     type: "website",
     locale: "en_IN",
-    siteName: "Sukhram Singh Modern Public School",
+    siteName: "Sukhram Singh Modern Public School (Sample Concept)",
   },
 };
 
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "EducationalOrganization",
-  name: "Sukhram Singh Modern Public School",
-  alternateName: "सुखराम सिंह मॉडर्न पब्लिक स्कूल",
-  identifier: "09700319517",
+  name: "Sukhram Singh Modern Public School (Sample Design)",
+  alternateName: "सुखराम सिंह मॉडर्न पब्लिक स्कूल (सैंपल डिज़ाइन)",
   foundingDate: "2014",
   address: {
     "@type": "PostalAddress",
@@ -52,14 +48,8 @@ const jsonLd = {
     postalCode: "231216",
     addressCountry: "IN",
   },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: 24.698,
-    longitude: 83.003,
-  },
-  hasCredential: "UDISE: 09700319517",
   educationalLevel: "Primary and Upper Primary Education (Classes 1 to 8)",
-  isicV4: "8510",
+  description: "Sample institutional website design created for demonstration purposes only.",
 };
 
 export default function RootLayout({

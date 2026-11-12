@@ -41,7 +41,7 @@ export default function AcademicsOverviewPage() {
             </div>
 
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-              At Sukhram Singh Modern Public School, education is calibrated to the developmental needs of elementary school learners. Our program spans two clearly defined phases: <strong>Primary Education (Classes 1–5)</strong> and <strong>Upper Primary Education (Classes 6–8)</strong>, taught in a recognized co-educational setting under UDISE Code <strong>09700319517</strong>.
+              At Sukhram Singh Modern Public School, education is calibrated to the developmental needs of elementary school learners. Our program spans two clearly defined phases: <strong>Primary Education (Classes 1–5)</strong> and <strong>Upper Primary Education (Classes 6–8)</strong>, taught in an engaging co-educational setting in Madhupur, Robertsganj.
             </p>
 
             <div className="p-4 rounded-xl bg-[#F7F8FA] border border-slate-200 flex items-start gap-3">

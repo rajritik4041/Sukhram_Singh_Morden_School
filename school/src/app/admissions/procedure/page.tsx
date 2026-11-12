@@ -39,7 +39,7 @@ export default function AdmissionProcedurePage() {
       title: "Formal Enrollment & Fee Receipt",
       timing: "Upon Admission Confirmation",
       description:
-        "Upon review and selection, parents complete the admission formalities at the administrative counter and receive an official fee receipt and student admission registration number.",
+        "Upon review and selection, parents complete the admission formalities at the administrative counter and receive a fee receipt and student admission registration number.",
       actionText: "Review Fee Guidelines",
       actionHref: "/admissions/fee-structure",
     },

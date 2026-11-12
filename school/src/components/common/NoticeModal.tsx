@@ -21,12 +21,12 @@ export default function NoticeModal({ notice, isOpen, onClose }: NoticeModalProp
     const element = document.createElement("a");
     const file = new Blob([
       `SUKHRAM SINGH MODERN PUBLIC SCHOOL, MADHUPUR, SONBHADRA\n` +
-      `UDISE: 09700319517 | ESTABLISHED 2014\n\n` +
-      `OFFICIAL NOTICE: ${notice.title}\n` +
+      `CLASSES 1 TO 8 | ESTABLISHED 2014\n\n` +
+      `NOTICE CIRCULAR: ${notice.title}\n` +
       `Category: ${notice.category} | Date: ${notice.date}\n\n` +
       `Summary:\n${notice.summary}\n\n` +
       `Detailed Notice:\n${notice.content}\n\n` +
-      `Issued under authority of Sukhram Singh Modern Public School Administrative Desk.`
+      `Issued for student & parent guidance.`
     ], { type: "text/plain" });
     element.href = URL.createObjectURL(file);
     element.download = `${notice.id}-${notice.title.slice(0, 25).replace(/\s+/g, "_")}.txt`;
@@ -71,7 +71,7 @@ export default function NoticeModal({ notice, isOpen, onClose }: NoticeModalProp
             <span>•</span>
             <span className="flex items-center gap-1">
               <ShieldCheck className="w-3.5 h-3.5 text-[#C6A15B]" />
-              <span>UDISE: 09700319517</span>
+              <span>Classes 1–8</span>
             </span>
           </div>
         </div>

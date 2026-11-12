@@ -11,8 +11,8 @@ export default function FeeStructurePage() {
   const handleDownloadNotice = () => {
     const content =
       `SUKHRAM SINGH MODERN PUBLIC SCHOOL, MADHUPUR, SONBHADRA\n` +
-      `UDISE: 09700319517 | ESTD: 2014 | CLASSES: 1 TO 8\n\n` +
-      `OFFICIAL FEE POLICY & STRUCTURE GUIDELINES (ACADEMIC SESSION 2025–2026)\n\n` +
+      `ESTD: 2014 | CLASSES: 1 TO 8\n\n` +
+      `SAMPLE FEE POLICY & STRUCTURE GUIDELINES (ACADEMIC SESSION 2025–2026)\n\n` +
       `1. REGULATORY COMPLIANCE:\n` +
       `   Fees are established under the Private Unaided Recognized institutional guidelines\n` +
       `   as prescribed by the Department of Basic Education, Uttar Pradesh.\n\n` +
@@ -68,15 +68,15 @@ export default function FeeStructurePage() {
               Sukhram Singh Modern Public School operates with a clear commitment to community accessibility. In adherence to our institutional guidelines and ethical standards, fee schedules are kept modest and fair to ensure children across Madhupur and Robertsganj receive high-standard foundational schooling.
             </p>
 
-            {/* Official Content Integrity Alert */}
+            {/* Fee Transparency Alert */}
             <div className="p-4 rounded-xl bg-amber-50 border border-amber-200 flex items-start gap-3">
               <AlertCircle className="w-5 h-5 text-amber-700 shrink-0 mt-0.5" />
               <div className="text-xs text-amber-800 space-y-1">
                 <p className="font-bold">
-                  Official Content Accuracy & Fee Schedule Policy:
+                  Fee Schedule Transparency Notice:
                 </p>
                 <p>
-                  In accordance with institutional guidelines, exact rupee figures for monthly tuition and development levies are not published online to prevent discrepancies. Official printed fee sheets approved by the School Management Committee are provided directly to parents during admission counseling.
+                  In accordance with institutional guidelines, exact rupee figures for monthly tuition and development levies are provided directly to parents during admission counseling.
                 </p>
               </div>
             </div>
@@ -154,7 +154,7 @@ export default function FeeStructurePage() {
               <div className="space-y-2 text-center sm:text-left">
                 <div className="flex items-center justify-center sm:justify-start gap-2 text-xs font-bold text-[#C6A15B]">
                   <FileText className="w-4 h-4" />
-                  <span>OFFICIAL DOCUMENT DOWNLOAD</span>
+                  <span>SAMPLE DOCUMENT DOWNLOAD</span>
                 </div>
                 <h3 className="text-xl font-serif-title font-bold text-white">
                   Fee Policy & Payment Instruction Notice
@@ -184,8 +184,8 @@ export default function FeeStructurePage() {
 
             <div className="space-y-3">
               {[
-                "Fees must be deposited at the school administrative fee counter during official working hours (8:00 AM – 2:30 PM, Monday through Saturday).",
-                "Official printed receipts with the school seal are issued immediately upon every payment. Parents are advised to preserve receipts for academic records.",
+                "Fees must be deposited at the school administrative fee counter during office working hours (8:00 AM – 2:30 PM, Monday through Saturday).",
+                "Printed receipts with the school seal are issued upon every payment. Parents are advised to preserve receipts for academic records.",
                 "Fees may be remitted on a monthly, quarterly, or semi-annual schedule as chosen at the time of admission.",
                 "For any queries regarding fee receipts or concessions, parents may contact the school accounts desk directly.",
               ].map((inst, i) => (

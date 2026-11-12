@@ -58,7 +58,7 @@ export default function ContactPage() {
       <main className="flex-1">
         <PageHero
           title="Contact & Location"
-          subtitle="Official institutional contact desk, verified address, office timings, and visitor directions in Madhupur, Robertsganj."
+          subtitle="Institutional contact desk, address, office timings, and visitor directions in Madhupur, Robertsganj."
           badge="Campus Reach"
           breadcrumbs={[{ label: "Contact Us" }]}
         />
@@ -93,7 +93,7 @@ export default function ContactPage() {
                         {settings.address || "Village: Madhupur (Bat Bantara), Block: Robertsganj, District: Sonbhadra, Uttar Pradesh – 231216"}
                       </p>
                       <p className="text-[11px] font-semibold text-[#176B67] pt-1">
-                        Government UDISE Code: {settings.udiseCode || "09700319517"}
+                        Classes 1 to 8 (Co-educational) • Madhupur
                       </p>
                     </div>
                   </div>
@@ -117,7 +117,7 @@ export default function ContactPage() {
                   {/* Contact Number & Email Status */}
                   <div className="p-5 rounded-2xl bg-[#F7F8FA] border border-slate-200 space-y-2 text-xs">
                     <h4 className="font-bold text-[#102A43] text-sm">
-                      Official Phone & Electronic Mail
+                      Institutional Phone & Electronic Mail
                     </h4>
                     {settings.officialPhonePlaceholder && !settings.officialPhonePlaceholder.includes("Being updated") ? (
                       <div className="flex items-center gap-2 text-slate-700">
@@ -136,7 +136,7 @@ export default function ContactPage() {
                       </div>
                     ) : null}
                     <p className="text-slate-600">
-                      {settings.officialPhonePlaceholder || "Official telephone lines and dedicated school email addresses are maintained by school administration."}
+                      {settings.officialPhonePlaceholder || "Contact lines and email addresses are being updated by administration."}
                     </p>
                     <div className="p-3 bg-white rounded-lg border border-slate-200 text-slate-500 text-[11px]">
                       For urgent inquiries, please visit the campus administrative office in person during operational hours.
@@ -335,7 +335,7 @@ export default function ContactPage() {
                   <strong>Transit Landmark:</strong> Accessible via Bat Bantara connecting road in Madhupur, Robertsganj.
                 </span>
                 <span className="text-[#176B67] font-semibold">
-                  School UDISE: 09700319517
+                  Classes 1 to 8 (Co-ed) • Madhupur
                 </span>
               </div>
             </div>

@@ -55,13 +55,13 @@ export default function FacilitiesPage() {
               <div className="space-y-1 text-center md:text-left">
                 <div className="flex items-center justify-center md:justify-start gap-2 text-xs font-bold uppercase tracking-wider text-[#C6A15B]">
                   <Sparkles className="w-3.5 h-3.5" />
-                  <span>Public Educational Directory Verified List</span>
+                  <span>Campus Infrastructure Highlights</span>
                 </div>
                 <h3 className="text-xl font-serif-title font-bold text-white">
                   21 Classrooms • Library • Computer ICT • Pure Water & Sanitation
                 </h3>
                 <p className="text-xs text-slate-300">
-                  Registered under UDISE Code: 09700319517 in Madhupur, Robertsganj, Sonbhadra.
+                  Located in Madhupur, Bat Bantara, Robertsganj, Sonbhadra (Classes 1–8).
                 </p>
               </div>
 

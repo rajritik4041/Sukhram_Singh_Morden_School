@@ -49,7 +49,7 @@ export default function NoticesPage() {
       <main className="flex-1">
         <PageHero
           title="Notices & Circulars"
-          subtitle="Official institutional bulletin board for examination datesheets, holiday announcements, circulars, and admission notifications."
+          subtitle="Campus bulletin board for examination datesheets, holiday announcements, circulars, and admission notifications."
           badge="Information Desk"
           breadcrumbs={[{ label: "Notices & Announcements" }]}
         />
